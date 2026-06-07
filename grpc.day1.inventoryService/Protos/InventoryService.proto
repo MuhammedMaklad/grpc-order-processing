@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option csharp_namespace = "grpc.day1.inventoryService.Protos";
+
+import "InventoryModels.proto";
+service InventoryService {
+	rpc DeductStock(DeductStockRequest) returns (DeductStockResponse);
+}

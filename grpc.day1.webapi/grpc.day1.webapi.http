@@ -1,0 +1,6 @@
+@grpc.day1.webapi_HostAddress = http://localhost:5151
+
+GET {{grpc.day1.webapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

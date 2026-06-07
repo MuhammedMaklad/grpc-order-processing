@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Protos\OrderModels.proto" />
+    <None Remove="Protos\OrderService.proto" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Grpc.AspNetCore" Version="2.49.0" />
+    <PackageReference Include="Grpc.AspNetCore.Web" Version="2.80.0" />
+	<PackageReference Include="Grpc.AspNetCore.Server.Reflection" Version="2.64.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Protobuf Include="..\grpc.day1.inventoryService\Protos\InventoryModels.proto" GrpcServices="Client">
+      <Link>Protos\InventoryModels.proto</Link>
+    </Protobuf>
+    <Protobuf Include="..\grpc.day1.inventoryService\Protos\InventoryService.proto" GrpcServices="Client">
+      <Link>Protos\InventoryService.proto</Link>
+    </Protobuf>
+    <Protobuf Include="..\grpc.day1.paymentService\Protos\PaymentModels.proto" GrpcServices="Client">
+      <Link>Protos\PaymentModels.proto</Link>
+    </Protobuf>
+    <Protobuf Include="..\grpc.day1.paymentService\Protos\PaymentService.proto" GrpcServices="Client">
+      <Link>Protos\PaymentService.proto</Link>
+    </Protobuf>
+    <Protobuf Include="Protos\OrderModels.proto" GrpcServices="None" ProtoRoot="Protos" />
+    <Protobuf Include="Protos\OrderService.proto" GrpcServices="Server" ProtoRoot="Protos" />
+  </ItemGroup>
+
+</Project>

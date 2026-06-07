@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option csharp_namespace = "grpc.day1.webapi.Protos";
+
+import "OrderModels.proto";
+
+service OrderService {
+	rpc ProcessOrder(OrderRequest) returns (OrderResponse);
+}
