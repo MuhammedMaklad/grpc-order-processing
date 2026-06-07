@@ -17,6 +17,7 @@ obj/
 ## Node
 node_modules/
 frontend/node_modules/
+Frontend-Consumer/node_modules
 
 ## Build results
 [Dd]ebug/
